@@ -25,7 +25,7 @@ from googleapiclient import errors
 from phantom.action_result import ActionResult
 from phantom.base_connector import BaseConnector
 
-from gcloudcomputeengine_consts import *
+import gcloudcomputeengine_consts as consts
 
 
 class RetVal(tuple):
@@ -52,23 +52,23 @@ class GcloudComputeEngineConnector(BaseConnector):
                     error_code = e.args[0]
                     error_message = e.args[1]
                 elif len(e.args) == 1:
-                    error_code = ERROR_CODE_MESSAGE
+                    error_code = consts.ERROR_CODE_MESSAGE
                     error_message = e.args[0]
             else:
-                error_code = ERROR_CODE_MESSAGE
-                error_message = ERROR_MESSAGE_UNAVAILABLE
+                error_code = consts.ERROR_CODE_MESSAGE
+                error_message = consts.ERROR_MESSAGE_UNAVAILABLE
         except:
-            error_code = ERROR_CODE_MESSAGE
-            error_message = ERROR_MESSAGE_UNAVAILABLE
+            error_code = consts.ERROR_CODE_MESSAGE
+            error_message = consts.ERROR_MESSAGE_UNAVAILABLE
 
         try:
-            if error_code in ERROR_CODE_MESSAGE:
+            if error_code in consts.ERROR_CODE_MESSAGE:
                 error_text = f"Error Message: {error_message}"
             else:
                 error_text = f"Error Code: {error_code}. Error Message: {error_message}"
         except:
-            self.debug_print(PARSE_ERROR_MESSAGE)
-            error_text = PARSE_ERROR_MESSAGE
+            self.debug_print(consts.PARSE_ERROR_MESSAGE)
+            error_text = consts.PARSE_ERROR_MESSAGE
 
         return error_text
 
@@ -82,7 +82,7 @@ class GcloudComputeEngineConnector(BaseConnector):
             )
 
             self._client = googleapiclient.discovery.build(
-                COMPUTE, COMPUTE_VERSION, credentials=credentials
+                consts.COMPUTE, consts.COMPUTE_VERSION, credentials=credentials
             )
 
         except Exception as e:
