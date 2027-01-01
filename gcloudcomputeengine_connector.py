@@ -57,7 +57,7 @@ class GcloudComputeEngineConnector(BaseConnector):
             else:
                 error_code = consts.ERROR_CODE_MESSAGE
                 error_message = consts.ERROR_MESSAGE_UNAVAILABLE
-        except:
+        except BaseException:
             error_code = consts.ERROR_CODE_MESSAGE
             error_message = consts.ERROR_MESSAGE_UNAVAILABLE
 
@@ -66,7 +66,7 @@ class GcloudComputeEngineConnector(BaseConnector):
                 error_text = f"Error Message: {error_message}"
             else:
                 error_text = f"Error Code: {error_code}. Error Message: {error_message}"
-        except:
+        except BaseException:
             self.debug_print(consts.PARSE_ERROR_MESSAGE)
             error_text = consts.PARSE_ERROR_MESSAGE
 
