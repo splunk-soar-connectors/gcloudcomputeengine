@@ -1,4 +1,4 @@
-# File: gcloudcomputeengine_consts.py
+# This source file is gcloudcomputeengine_consts.py.
 #
 # Copyright (c) 2021-2025 Splunk Inc.
 #

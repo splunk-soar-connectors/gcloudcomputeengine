@@ -1,4 +1,4 @@
-# File: gcloudcomputeengine_connector.py
+# This source file is gcloudcomputeengine_connector.py.
 #
 # Copyright (c) 2021-2025 Splunk Inc.
 #
