@@ -1,7 +1,7 @@
 # Google Cloud Compute Engine
 
 Publisher: Splunk Community <br>
-Connector Version: 1.0.6 <br>
+Connector Version: 1.1.0 <br>
 Product Vendor: Google <br>
 Product Name: Compute Engine <br>
 Minimum Product Version: 7.0.0
