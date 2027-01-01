@@ -1,10 +1,10 @@
 # Google Cloud Compute Engine
 
-Publisher: Splunk Community \
-Connector Version: 1.0.6 \
-Product Vendor: Google \
-Product Name: Compute Engine \
-Minimum Product Version: 5.3.5
+Publisher: Splunk Community <br>
+Connector Version: 1.0.6 <br>
+Product Vendor: Google <br>
+Product Name: Compute Engine <br>
+Minimum Product Version: 7.0.0
 
 This app integrates with google cloud compute engine API that supports investigative and generic actions
 
@@ -32,17 +32,17 @@ VARIABLE | REQUIRED | TYPE | DESCRIPTION
 
 ### Supported Actions
 
-[test connectivity](#action-test-connectivity) - Validate the asset configuration for connectivity using supplied configuration \
-[tag instance](#action-tag-instance) - Modify tags on instance \
-[describe instance](#action-describe-instance) - Get instance information \
-[stop instance](#action-stop-instance) - Stops an instance \
+[test connectivity](#action-test-connectivity) - Validate the asset configuration for connectivity using supplied configuration <br>
+[tag instance](#action-tag-instance) - Modify tags on instance <br>
+[describe instance](#action-describe-instance) - Get instance information <br>
+[stop instance](#action-stop-instance) - Stops an instance <br>
 [start instance](#action-start-instance) - Starts an instance that was previously stopped
 
 ## action: 'test connectivity'
 
 Validate the asset configuration for connectivity using supplied configuration
 
-Type: **test** \
+Type: **test** <br>
 Read only: **True**
 
 #### Action Parameters
@@ -57,7 +57,7 @@ No Output
 
 Modify tags on instance
 
-Type: **generic** \
+Type: **generic** <br>
 Read only: **False**
 
 #### Action Parameters
@@ -86,7 +86,7 @@ summary.total_objects_successful | numeric | | 1 |
 
 Get instance information
 
-Type: **investigate** \
+Type: **investigate** <br>
 Read only: **True**
 
 #### Action Parameters
@@ -120,7 +120,7 @@ summary.total_objects_successful | numeric | | 1 |
 
 Stops an instance
 
-Type: **generic** \
+Type: **generic** <br>
 Read only: **False**
 
 #### Action Parameters
@@ -153,7 +153,7 @@ summary.total_objects_successful | numeric | | 1 |
 
 Starts an instance that was previously stopped
 
-Type: **generic** \
+Type: **generic** <br>
 Read only: **False**
 
 #### Action Parameters
@@ -186,7 +186,7 @@ ______________________________________________________________________
 
 Auto-generated Splunk SOAR Connector documentation.
 
-Copyright 2025 Splunk Inc.
+Copyright 2027 Splunk Inc.
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
